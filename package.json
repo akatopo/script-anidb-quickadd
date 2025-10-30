@@ -1,0 +1,30 @@
+{
+  "name": "script_anidb_quickadd",
+  "version": "1.0.0",
+  "main": "animetitles-xml-to-json.js",
+  "scripts": {
+    "watch": "rollup -c --watch",
+    "build": "rollup -c",
+    "build-indices": "node animetitles-xml-to-json.js && node generate-search-index.js",
+    "release": "dotenv release-it --",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "type": "module",
+  "description": "",
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^25.0.7",
+    "@rollup/plugin-node-resolve": "^15.2.3",
+    "dotenv-cli": "^7.3.0",
+    "eslint": "^8.56.0",
+    "prettier": "3.3.3",
+    "release-it": "^17.0.1",
+    "rollup": "^4.9.2"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^4.5.0",
+    "lunr": "^2.3.9",
+    "lunr-languages": "^1.14.0",
+    "sanitize-filename": "^1.6.3"
+  }
+}
